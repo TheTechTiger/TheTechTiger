@@ -86,9 +86,12 @@
 <details>
   <summary><h2>📊 GitHub stats</h2></summary>
 
+  <!-- G-code is generated 3D-printer toolpaths, HTML/CSS are templates/styles,
+       and EvernightLonelyDanceESP8266 is generated C arrays from GIF frames.
+       Hiding those keeps the card about hand-written code: Python comes first (41%). -->
   <p align="left">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=TheTechTiger&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheTechTiger&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=TheTechTiger&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheTechTiger&layout=compact&theme=tokyonight&hide_border=true&hide=G-code,HTML,CSS&exclude_repo=EvernightLonelyDanceESP8266" alt="Top languages — Python first" />
   </p>
   <p align="left">
     <img src="https://streak-stats.demolab.com/?user=TheTechTiger&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
