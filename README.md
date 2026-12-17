@@ -35,6 +35,7 @@
   - 👁 Made **VisionX**, a 100% local AI camera under $17 (ESP32-CAM + Gemma 3)
   - 🗣 Rebuilt **Shatavadhani** four times — Discord bot → face-unlock desktop voice assistant
   - 🏆 Winner: Byte Battle (TechMantra 2025), JSPM Hackathon "Unbox", IETE national-level competitions
+   - ⚡ Competed in **30+ hackathons** across IoT, AI, web and security
   - 👯 Founder &amp; Tech Lead at **Team DevCore** — open to IoT, applied AI and automation collaborations
   - 💬 Ask me about Python, IoT, embedded systems, local LLMs or lab automation
 
@@ -74,6 +75,7 @@
     <a href="https://github.com/TheTechTiger/Shatavadhani"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=TheTechTiger&repo=Shatavadhani&theme=tokyonight&hide_border=true&show_icons=true" alt="Shatavadhani" /></a>
     <a href="https://github.com/TheTechTiger/MHTCET-cutoff-pdf-to-excel"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=TheTechTiger&repo=MHTCET-cutoff-pdf-to-excel&theme=tokyonight&hide_border=true&show_icons=true" alt="MHTCET cutoff PDF to Excel" /></a>
     <a href="https://github.com/TheTechTiger/Ad-Blocking-DNS-Server-with-Node-MCU"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=TheTechTiger&repo=Ad-Blocking-DNS-Server-with-Node-MCU&theme=tokyonight&hide_border=true&show_icons=true" alt="Ad-blocking DNS server" /></a>
+    <a href="https://github.com/TheTechTiger/AgriGuardEdge"><img width="300" src="https://github-readme-stats.vercel.app/api/pin/?username=TheTechTiger&repo=AgriGuardEdge&theme=tokyonight&hide_border=true&show_icons=true" alt="AgriGuardEdge" /></a>
   </p>
 
   <p align="left">
@@ -107,6 +109,8 @@
   - 🥇 **1st Prize** — National Level Project Competition (Bionic Hand), IETE @ JSPM BSCOER
   - 🥈 **2nd Prize** — National Level Project Competition (VisionX), IETE @ JSPM BSCOER
   - ⭐ **Most Real-World Ready Project** — AgroSense, Innovation Hackathon @ Cummins College
+  - 🏆 **Rank 20** — HERROCTF 2026, 2700/2700 score ([announcement](https://www.linkedin.com/posts/techtiger_ctf-cybersecurity-hierroctf2026-share-7530496075372113922-e2iE/))
+  - 🏅 **4th Place — IoT Domain** — Fusion Hackathon @ SKNCOE (AgriGuardEdge, ESP32-S3 irrigation anomaly detection)
 
 </details>
 
